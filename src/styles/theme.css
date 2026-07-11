@@ -1,0 +1,43 @@
+:root{
+
+  /* ========= COLORS ========= */
+
+  --primary:#F59E0B;
+  --primary-dark:#B45309;
+
+  --secondary:#1C1917;
+
+  --accent:#FB7185;
+
+  --success:#10B981;
+
+  --danger:#EF4444;
+
+  /* ========= BACKGROUND ========= */
+
+  --background:#0C0A09;
+
+  --surface:#1C1917;
+
+  --surface-light:#292524;
+
+  /* ========= TEXT ========= */
+
+  --text:#FAFAF9;
+
+  --text-secondary:#A8A29E;
+
+  /* ========= BORDER ========= */
+
+  --border:#44403C;
+
+  /* ========= SHADOW ========= */
+
+  --shadow:
+      0 20px 50px rgba(0,0,0,.35);
+
+  /* ========= RADIUS ========= */
+
+  --radius:24px;
+
+}
